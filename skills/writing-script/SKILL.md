@@ -88,18 +88,37 @@ Không đánh nhãn 7 bước này vào lời thoại thực tế, nhưng đảm
 Mỗi phần phải có ít nhất một điểm giữ chân mang tính giải trí: Meme Internet, Reaction GIF, câu nói trending phù hợp, sarcasm, câu thơ chế, so sánh vô lý nhưng dễ hiểu, ví dụ đời thường, hình ảnh phóng đại, tình huống bất ngờ, cắt ngang lời dẫn bằng visual joke, fake expectation có payoff.
 
 - Không ép buộc meme vào đoạn cần sự nghiêm túc. Hài hước phải đúng timing, không phá hỏng thông tin.
-- *Ví dụ:* `"Miễn phí nghe có vẻ là một món quà từ thiên đường. Nhưng trên Internet, nếu một sản phẩm miễn phí, đôi khi bạn không phải khách hàng — bạn chỉ là người đang thử vai cho vị trí khách hàng tương lai. **[meme: meme người nhìn nghi ngờ, zoom-in chậm]**"`
+- *Ví dụ:*
+
+Miễn phí nghe có vẻ là một món quà từ thiên đường.
+
+**[Meme: người nhìn nghi ngờ, zoom-in chậm, 2s]**
+
+Nhưng trên Internet, nếu một sản phẩm miễn phí, đôi khi bạn không phải khách hàng — bạn chỉ là người đang thử vai cho vị trí khách hàng tương lai.
 
 ---
 
-## 6. Visual Storytelling — Quy tắc hình ảnh & Định dạng tag
+## 6. Visual Storytelling — Quy tắc hình ảnh, Ngắt dòng & Định dạng tag
 
-- Visual **không phải** ghi chú phụ; phải đặt **trực tiếp trong câu lời thoại**, đúng thời điểm nội dung được nói đến. Không tách lời thoại và visual thành hai khu vực độc lập.
-- **Định dạng tag:** đặt trong dấu ngoặc vuông, có dấu cách trước tag, và **bôi đậm toàn bộ tag**: ` **[Loại visual: mô tả chi tiết, thời lượng, chuyển động/transition]**`
+- Visual **không phải** ghi chú phụ; phải đặt **đúng thời điểm nội dung được nói đến** theo dòng chảy lời thoại (không tách thành 2 khu vực lời thoại riêng / visual riêng).
+- **Định dạng tag:** đặt trong dấu ngoặc vuông và **bôi đậm toàn bộ tag**: `**[Loại visual: mô tả chi tiết, chuyển động/transition, thời lượng]**`
+- **Quy tắc xuống dòng bắt buộc (giúp đọc thoại & dựng cảnh rõ ràng):**
+  - **Sau mỗi câu nói** (hoặc mỗi vế ngắt nhịp khi đang xen cảnh giữa câu) **bắt buộc xuống dòng + để 1 dòng trống** trước dòng tiếp theo.
+  - **Mỗi tag `**[... ]**` bắt buộc nằm trên 1 dòng riêng**, có **1 dòng trống phía trên và 1 dòng trống phía dưới**; **không** viết gộp lời nói và `[...]` trên cùng một dòng hay thành một đoạn văn dài liền mạch.
 
 **Ví dụ chuẩn:**
-> "Photoshop là một trong những phần mềm chỉnh sửa ảnh nổi tiếng nhất thế giới, được sử dụng trong rất nhiều lĩnh vực từ thiết kế, nhiếp ảnh cho đến quảng cáo. **[Hình ảnh: logo Photoshop xuất hiện, sau đó các giao diện Photoshop từ những phiên bản khác nhau morphing liên tục]**"
-> "Nhưng thứ chúng ta cần quan tâm không phải chỉ là cái tên, mà là những gì bạn thực sự được sử dụng. **[Screen recording: mở trang sản phẩm Photoshop, cursor di chuyển đến khu vực phiên bản miễn phí]**"
+
+Well, câu trả lời nghe có vẻ rất khoa học viễn tưởng,
+
+**[Footage: cảnh concert Hatsune Miku, đèn laser quét qua biển lightstick, camera đẩy chậm từ khán đài lên sân khấu, 4s]**
+
+nhưng thật ra nó bắt đầu từ một thứ khá khiêm tốn: một phần mềm tên là Vocaloid,
+
+**[Hình ảnh: logo Vocaloid xuất hiện, zoom out, lộ ra giao diện phần mềm trên màn hình máy tính, 3s]**
+
+do Yamaha phát triển và ra mắt lần đầu năm 2004.
+
+**[Screen recording: mở trang sản phẩm Photoshop, cursor di chuyển đến khu vực phiên bản miễn phí, 3s]**
 
 ---
 
@@ -183,10 +202,10 @@ Các visual phải liên kết nhau bằng match cut, morph transition, whip pan
 - **Visual style:**
 
 ## PHẦN 1 — HOOK (30 GIÂY)
-(Từng câu có visual tag trực tiếp bên trong câu; mỗi visual 1–3 giây; tối thiểu 3 visual beat/câu)
+(Mỗi câu nói/vế ngắt nhịp và mỗi tag **[...]** nằm trên dòng riêng, cách nhau 1 dòng trống; mỗi visual 1–3 giây; tối thiểu 3 visual beat/câu)
 
 ## PHẦN 2 — [TÊN PHẦN]
-(Câu mở đầu bối cảnh; đảo ngược ngữ nghĩa; visual tag trực tiếp 3–6 giây; tối thiểu 3 visual beat/câu)
+(Câu mở đầu bối cảnh; đảo ngược ngữ nghĩa; xuống dòng + 1 dòng trống sau mỗi câu nói và mỗi tag **[...]**; visual 3–6 giây; tối thiểu 3 visual beat/câu)
 
 ## PHẦN 3..N — [TÊN PHẦN]
 (Tiếp tục cấu trúc tương tự, linh hoạt số phần theo chủ đề)
@@ -208,6 +227,7 @@ Các visual phải liên kết nhau bằng match cut, morph transition, whip pan
 - [ ] Không viết kiểu AI liệt kê thông tin, không lặp cấu trúc câu, không lạm dụng `"Nhưng"` quá lộ.
 - [ ] Mỗi phần có cú đảo chiều thực sự có ý nghĩa, không biến video thành bài giảng hay chuỗi meme.
 - [ ] **Không bịa** số liệu, sự kiện, tính năng hoặc trải nghiệm thực tế.
-- [ ] Mỗi câu đều có **tối thiểu 3 visual beat** (hoặc 3 lần thay đổi visual), ghi rõ thời lượng ước tính, chuyển động và transition, tag đúng định dạng ` **[...]**`.
+- [ ] Mỗi câu đều có **tối thiểu 3 visual beat** (hoặc 3 lần thay đổi visual), ghi rõ thời lượng ước tính, chuyển động và transition, tag đúng định dạng `**[...]**`.
+- [ ] **Đúng quy tắc ngắt dòng:** sau mỗi câu nói/vế ngắt nhịp và sau mỗi khối `**[...]**` đều xuống dòng + 1 dòng trống; không gộp lời thoại và `[...]` dính liền thành khối văn bản đặc.
 - [ ] Thông tin phần mềm có screenshot/screen recording; kiến thức khó có motion graphics từng bước; đối tượng có thật ưu tiên hình ảnh thật.
 - [ ] Hook 30s tạo ≥2 câu hỏi ngầm, nhịp 1–3s/shot; 4 câu hỏi cuối chỉ hỏi nội dung đã xuất hiện trong video.

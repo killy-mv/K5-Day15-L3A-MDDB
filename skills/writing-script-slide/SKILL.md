@@ -53,7 +53,7 @@ Mỗi slide phải thuộc **1 trong 4 kiểu** sau:
    - **Chuẩn chuyển động & khung hình (BẮT BUỘC):**
      - Tốc độ khung hình **tối thiểu 24 fps** (`>= 24 fps`).
      - Có **camera move / camera panning & zoom** theo diễn biến nội dung để luôn **giữ điểm quan trọng nhất ở chính giữa khung hình** của người xem.
-     - Dùng đường cong gia tốc **`easeInExpo`** cho các pha chuyển động camera / xuất hiện chi tiết.
+     - Dùng đường cong gia tốc **`easeInOutExpo`** cho các pha chuyển động camera / xuất hiện chi tiết.
    - **Định dạng xuất khi dựng `.pptx`/DeckCraft:** ưu tiên xuất **Video MP4 (24–30fps)** nhúng bằng `insert.video` kèm `media.options` (`autoplay: true, loop: true`) để chạy mượt full màu trên 1 slide duy nhất; chỉ dùng GIF ≥24fps khi cần mở trên trình chiếu web không hỗ trợ MP4.
    - Mô tả rõ từng bước xuất hiện (Step 1 → Step 2 → ...) và chuyển động camera.
 4. **Slide Chứng minh thực tế (Screenshot / Demo):**
@@ -91,16 +91,19 @@ Mỗi phần phải có ít nhất **1 cú đảo ngược thực sự có ý ng
 
 ---
 
-## 5. Nhịp Lời nói & Tag chỉ dẫn Slide
+## 5. Nhịp Lời nói & Quy tắc xuống dòng Tag chỉ dẫn Slide
 
 Thay vì đếm beat cắt cảnh 1–3s như video YouTube, kịch bản slide căn theo **từng slide và thời lượng nói dự kiến** (ước lượng theo tốc độ nói tự nhiên ~**130–150 từ/phút**).
 
-Gắn tag chỉ dẫn **trực tiếp trong lời nói** đúng thời điểm người nói chỉ vào hình hoặc bấm chuyển hiệu ứng/slide, dùng định dạng **bôi đậm trong ngoặc vuông có dấu cách phía trước**: ` **[...]**`
+Gắn tag chỉ dẫn đúng thời điểm người nói chỉ vào hình hoặc bấm chuyển hiệu ứng/slide, dùng định dạng **bôi đậm trong ngoặc vuông**: `**[...]**`, và **bắt buộc tách dòng rõ ràng**:
+- **Sau mỗi câu nói (hoặc mỗi vế ngắt nhịp) và sau mỗi tag `**[...]**` bắt buộc xuống dòng + để 1 dòng trống** (`\n\n`).
+- Mỗi `**[...]**` nằm trên **1 dòng riêng** (có 1 dòng trống phía trên và phía dưới), **không** dính liền trên cùng dòng với lời thoại.
 
-- Chỉ vào hình sẵn có: ` **[Chỉ Hình 1: ...]**`
-- Bấm hiện hình tiếp theo / chuyển ý: ` **[Click — Hiện Hình 2: ...]**`
-- Chuyển sang slide mới / đổi màu cảm xúc: ` **[Chuyển Slide — Nền đỏ, gạch bỏ chữ: ...]**`
-- Chạy bước sơ đồ/motion graphics: ` **[Anim Bước 2: ...]**`
+Các loại tag thường dùng:
+- Chỉ vào hình sẵn có: `**[Chỉ Hình 1: ...]**`
+- Bấm hiện hình tiếp theo / chuyển ý: `**[Click — Hiện Hình 2: ...]**`
+- Chuyển sang slide mới / đổi màu cảm xúc: `**[Chuyển Slide — Nền đỏ, gạch bỏ chữ: ...]**`
+- Chạy bước sơ đồ/motion graphics: `**[Anim Bước 2: ...]**`
 
 ---
 
@@ -128,7 +131,12 @@ Gắn tag chỉ dẫn **trực tiếp trong lời nói** đúng thời điểm n
     2. `[Hình 2 (nếu có): ...]` — *Caption dưới hình:* `...`
     3. `[Hình 3 (nếu có): ...]` — *Caption dưới hình:* `...`
 - **Lời nói:**
-  "[Lời thoại tự nhiên bám công thức đảo ngược ngữ nghĩa, gắn tag ` **[...]**` đúng thời điểm nói tới từng hình hoặc bấm chuyển.]"
+
+  [Vế/câu mở đầu tự nhiên bám công thức đảo ngược ngữ nghĩa,]
+
+  **[Chỉ Hình 1: mô tả thời điểm chỉ hoặc bấm chuyển]**
+
+  [vế/câu tiếp theo giải thích hoặc đảo ngược.]
 
 ---
 
@@ -150,7 +158,7 @@ Gắn tag chỉ dẫn **trực tiếp trong lời nói** đúng thời điểm n
 - [ ] **Không tường chữ trên slide:** Slide chỉ có tối đa 1 tiêu đề in đậm ở trên + 1–3 hình kèm caption cực ngắn (2–8 từ) ở dưới, HOẶC chỉ 1 câu khẳng định, HOẶC chỉ motion graphics/sơ đồ.
 - [ ] **Đúng quy tắc màu sắc:** Mặc định trắng chữ đen font `Bahnschrift`; phủ định/ý nghĩa xấu dùng đỏ (kèm gạch bỏ nếu hợp) hoặc màu tối; tích cực/giải pháp dùng màu xanh.
 - [ ] **Đúng chất kể chuyện:** Có Hook mở đầu, đảo ngược ngữ nghĩa có chiều sâu, ví von/hài hước đúng lúc, không bịa số liệu/tính năng.
-- [ ] **Khớp nhịp nói & slide:** Tag ` **[...]**` nằm đúng câu nói tới hình/slide đó; thời lượng ước lượng khớp tổng thời gian bài trình bày.
+- [ ] **Khớp nhịp nói & ngắt dòng chuẩn:** Sau mỗi câu nói/vế ngắt nhịp và sau mỗi tag `**[...]**` đều xuống dòng + 1 dòng trống để tách riêng dòng thoại và dòng tag; thời lượng ước lượng khớp tổng thời gian bài trình bày.
 - [ ] **Đủ 4 câu hỏi cuối** bám sát nội dung đã trình bày.
 
 ---
